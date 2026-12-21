@@ -1,0 +1,41 @@
+<resources>
+    <!-- Ultra-wide 1920x720 design tokens -->
+    <!-- Taskbar rail width: 96dp to 110px on 1920 wide. At ~240dpi, 110px ~= 44dp. Use 100dp rail. -->
+    <dimen name="taskbar_rail_width">100dp</dimen>
+    <dimen name="taskbar_rail_width_px">110px</dimen>
+    <dimen name="taskbar_item_size">64dp</dimen>
+    <dimen name="taskbar_item_min_touch">56dp</dimen>
+    <dimen name="taskbar_item_spacing">16dp</dimen>
+    <dimen name="taskbar_top_margin">24dp</dimen>
+    <dimen name="taskbar_bottom_margin">24dp</dimen>
+
+    <!-- Screen margins -->
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="screen_padding_wide">32dp</dimen>
+    <dimen name="content_max_width">1600dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_corner">16dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_gap">16dp</dimen>
+    <dimen name="hairline_border">1dp</dimen>
+
+    <!-- Touch targets -->
+    <dimen name="touch_target_min">48dp</dimen>
+    <dimen name="touch_target_safe">56dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_display">40sp</dimen>
+    <dimen name="text_headline">28sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_clock_standby">64sp</dimen>
+
+    <!-- App grid -->
+    <dimen name="app_grid_item_size">110dp</dimen>
+    <dimen name="app_grid_spacing">24dp</dimen>
+    <dimen name="app_icon_size">48dp</dimen>
+</resources>

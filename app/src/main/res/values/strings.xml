@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">PatrolOS Launcher</string>
+
+    <!-- Home screen -->
+    <string name="nav_home">Home</string>
+    <string name="nav_offroad">Off-Road</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_standby">Standby</string>
+
+    <!-- CarPlay -->
+    <string name="carplay_label">CarPlay (di play)</string>
+    <string name="carplay_package_pref_key">carplay_package_name</string>
+    <string name="carplay_package_default">com.diplay.carplay</string>
+    <string name="carplay_summary">Select the installed CarPlay app package</string>
+    <string name="carpick_title">Choose CarPlay App</string>
+    <string name="carpick_subtitle">Installed packages</string>
+    <string name="carpick_select">Select</string>
+    <string name="carpick_cancel">Cancel</string>
+    <string name="carplay_floating_button">Show floating Nissan return button in CarPlay</string>
+    <string name="carplay_floating_button_summary">Show a small Nissan logo button over CarPlay to return to PatrolOS</string>
+
+    <!-- Theming -->
+    <string name="theme_title">Theme</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_dark_summary">Use matte obsidian surfaces</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_light_summary">Use light charcoal surfaces</string>
+    <string name="theme_accent">Accent Color</string>
+    <string name="theme_accent_summary">Patrol Warm Amber, Defender Sage, Ice Blue, Heritage Red, Titanium White</string>
+    <string name="theme_auto_night">Auto Night Mode</string>
+    <string name="theme_auto_night_summary">Switch dark/light automatically by time</string>
+    <string name="theme_accent_amber">Patrol Warm Amber</string>
+    <string name="theme_accent_sage">Defender Sage</string>
+    <string name="theme_accent_ice">Ice Blue</string>
+    <string name="theme_accent_red">Heritage Red</string>
+    <string name="theme_accent_titanium">Titanium White</string>
+
+    <!-- System & Kiosk -->
+    <string name="kiosk_title">System &amp; Kiosk Controls</string>
+    <string name="kiosk_overlay">Draw over other apps (Overlay)</string>
+    <string name="kiosk_overlay_summary">Required for the right-side taskbar</string>
+    <string name="kiosk_write_settings">Modify system settings</string>
+    <string name="kiosk_write_settings_summary">Required to hide status/navigation bars</string>
+    <string name="kiosk_usage_stats">Usage stats access</string>
+    <string name="kiosk_usage_stats_summary">Required to detect CarPlay foreground</string>
+    <string name="kiosk_location">Location</string>
+    <string name="kiosk_location_summary">Required for off-road compass and tilt monitor</string>
+    <string name="kiosk_storage">Storage and media</string>
+    <string name="kiosk_storage_summary">Required for app grid and local assets</string>
+    <string name="kiosk_notifications">Notification listener</string>
+    <string name="kiosk_notifications_summary">Required for signal/temp readouts</string>
+    <string name="kiosk_accessibility">Accessibility service</string>
+    <string name="kiosk_accessibility_summary">Optional: CarPlay foreground detection and hiding</string>
+    <string name="kiosk_hide_system_ui">Hide system UI (status + nav bars)</string>
+    <string name="kiosk_hide_system_ui_summary">Full kiosk mode: no stock Android UI</string>
+
+    <!-- Off-road monitor -->
+    <string name="offroad_title">Off-Road Monitor</string>
+    <string name="offroad_pitch">Pitch</string>
+    <string name="offroad_roll">Roll</string>
+    <string name="offroad_tilt">Tilt</string>
+    <string name="offroad_compass">Compass</string>
+    <string name="offroad_deg">°</string>
+    <string name="offroad_level">Level</string>
+    <string name="offroad_start">Start Monitoring</string>
+    <string name="offroad_stop">Stop Monitoring</string>
+
+    <!-- Standby clock -->
+    <string name="standby_title">Standby / Dim Clock</string>
+    <string name="standby_nissan">NISSAN</string>
+    <string name="standby_patrol">PATROL Y60</string>
+    <string name="standby_activate">Activate Standby</string>
+    <string name="standby_dim">Dim Clock Screen</string>
+    <string name="standby_wake">Wake</string>
+
+    <!-- Permissions dialog -->
+    <string name="perm_title">PatrolOS Permissions</string>
+    <string name="perm_message">PatrolOS needs these permissions to run as your vehicle launcher.</string>
+    <string name="perm_grant">Grant</string>
+    <string name="perm_later">Later</string>
+
+    <!-- App grid -->
+    <string name="apps_title">Apps &amp; Settings</string>
+    <string name="apps_no_apps">No apps installed</string>
+
+    <!-- Generic -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings">Settings</string>
+    <string name="time">Time</string>
+    <string name="temp">Temp</string>
+    <string name="signal">Signal</string>
+    <string name="wifi">Wi-Fi</string>
+</resources>

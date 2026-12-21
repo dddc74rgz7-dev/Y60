@@ -1,0 +1,6 @@
+<resources>
+    <integer name="config_taskbar_rail_width_dp">100</integer>
+    <integer name="config_taskbar_item_size_dp">64</integer>
+    <integer name="config_touch_target_min_dp">48</integer>
+    <integer name="config_touch_target_safe_dp">56</integer>
+</resources>

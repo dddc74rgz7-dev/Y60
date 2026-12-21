@@ -1,0 +1,10 @@
+<resources>
+
+    <!-- Taskbar item icon style -->
+    <style name="Widget.PatrolOS.TaskbarItem">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">@null</item>
+    </style>
+
+</resources>

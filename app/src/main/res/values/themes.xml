@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.PatrolOSLauncher" parent="android:Theme.Material.NoDisplay">
+        <!-- No action bar, full screen -->
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@color/surface_obsidian</item>
+    </style>
+
+    <!-- Splash theme for the launcher activity -->
+    <style name="Theme.PatrolOSLauncher.Splash" parent="Theme.PatrolOSLauncher">
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+    </style>
+
+</resources>

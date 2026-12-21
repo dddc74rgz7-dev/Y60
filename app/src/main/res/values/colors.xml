@@ -1,0 +1,41 @@
+<resources>
+    <!-- Base surfaces (Dark = default) -->
+    <color name="surface_obsidian">#0E1114</color>
+    <color name="surface_charcoal_glass">#161A1E</color>
+    <color name="surface_charcoal_glass_lift">#1E242A</color>
+    <color name="surface_container">#232A31</color>
+
+    <!-- Hairline borders -->
+    <color name="border_hairline">#2A333A</color>
+    <color name="border_subtle">#1F272E</color>
+
+    <!-- Text -->
+    <color name="text_on_surface">#FFFFFF</color>
+    <color name="text_on_surface_emphasis">#FFFFFFFF</color>
+    <color name="text_on_surface_medium">#B9C2CC</color>
+    <color name="text_on_surface_muted">#7A858F</color>
+    <color name="text_inverse">#0E1114</color>
+
+    <!-- Accent colors (default: Patrol Warm Amber) -->
+    <color name="accent_patrol_amber">#D97706</color>
+    <color name="accent_defender_sage">#869C7A</color>
+    <color name="accent_ice_blue">#7DD3FC</color>
+    <color name="accent_heritage_red">#B91C1C</color>
+    <color name="accent_titanium_white">#F5F5F4</color>
+
+    <!-- Default accent -->
+    <color name="accent_color">#D97706</color>
+    <color name="accent_color_on">#0E1114</color>
+
+    <!-- Standby / dim -->
+    <color name="standby_dim">#0A0C0E</color>
+    <color name="standby_clock_dim">#4A5560</color>
+    <color name="standby_nissan_dim">#2A333A</color>
+
+    <!-- Navigation / rail -->
+    <color name="rail_background">#0E1114</color>
+    <color name="rail_item_bg">#161A1E</color>
+    <color name="rail_item_active">#1E242A</color>
+    <color name="rail_item_icon">#B9C2CC</color>
+    <color name="rail_item_icon_active">#D97706</color>
+</resources>
