@@ -1,0 +1,119 @@
+============================================================
+PATROLOS LAUNCHER - GITHUB APK BUILD GUIDE
+============================================================
+This file explains how to build your PatrolOS Launcher APK using
+GitHub Actions, step by step. You do NOT need Android Studio or
+the Android SDK installed on your own computer.
+
+----------------------------------------------------------------
+WHAT IS INCLUDED
+----------------------------------------------------------------
+- .github/workflows/build.yml  -> the GitHub Actions workflow file
+- gradlew                      -> the Gradle wrapper script
+- app/build.gradle.kts         -> app build config (API 34, Compose)
+
+----------------------------------------------------------------
+STEP-BY-STEP: BUILD THE APK ON GITHUB
+----------------------------------------------------------------
+
+STEP 1: Push your project to GitHub
+-------------------------------------
+1. Create a new repository on GitHub (e.g. "PatrolOSLauncher").
+   Do NOT initialize it with a README (we already have files).
+2. In your repo, upload all files from this folder:
+   D:\patrol\PatrolOSLauncher\
+   Make sure these are included:
+     - .github/workflows/build.yml
+     - app/src/main/AndroidManifest.xml
+     - app/src/main/java/... (all Kotlin files)
+     - app/src/main/res/... (all resources)
+     - app/build.gradle.kts
+     - build.gradle.kts, settings.gradle.kts, gradle.properties
+     - gradlew, gradle/wrapper/gradle-wrapper.properties
+3. Commit and push to the "main" branch.
+
+STEP 2: Run the build
+---------------------
+Option A: Automatic (on every push to main)
+   The workflow starts automatically whenever you push changes.
+
+Option B: Manual (from the GitHub website)
+   1. Go to your repository on GitHub.com.
+   2. Click the "Actions" tab at the top.
+   3. On the left, click "Build PatrolOS Launcher APK".
+   4. Click the "Run workflow" dropdown button.
+   5. Choose branch "main" and click "Run workflow".
+
+STEP 3: Download the APK
+------------------------
+1. Wait for the build to finish (green check mark).
+   - Click the workflow run to see the logs.
+2. Scroll to the bottom of the run page and look for
+   "Artifacts" section.
+3. Click "PatrolOS-Launcher-APK" to download the ZIP.
+4. Extract the ZIP. Inside you will find:
+   app-debug.apk
+5. That APK is your PatrolOS Launcher. Transfer it to your
+   Raspberry Pi 4B (USB, ADB, Samba, etc.) and install.
+
+----------------------------------------------------------------
+HOW TO INSTALL THE APK ON YOUR RASPBERRY PI (LINEAGEOS 21)
+----------------------------------------------------------------
+Option 1: Using ADB (from your PC)
+   adb install app-debug.apk
+
+Option 2: Using the Pi directly
+   - Copy app-debug.apk to the Pi (USB stick or network share).
+   - Open a file manager on the Pi, tap the APK, and install.
+   - You may need to enable "Install unknown apps" for your
+     file manager in Android Settings.
+
+After installation, set PatrolOS as your default home launcher:
+   Settings > Apps > Default apps > Home app > PatrolOS Launcher
+Reboot the Pi. PatrolOS should launch immediately on boot
+(thanks to the BOOT_COMPLETED receiver).
+
+----------------------------------------------------------------
+WHAT THE WORKFLOW DOES (build.yml explained)
+----------------------------------------------------------------
+1. Checkout repository        -> Downloads your code from GitHub.
+2. Set up JDK 17              -> Installs Java 17 (required by AGP 8.2).
+3. Set up Android SDK         -> Installs Android command-line tools
+   and SDK platform 34 automatically.
+4. Enable Gradle wrapper      -> Makes gradlew executable on Linux.
+5. Build debug APK            -> Runs ./gradlew assembleDebug.
+6. Upload APK artifact        -> Saves app-debug.apk so you can
+   download it from the Actions run page.
+
+----------------------------------------------------------------
+TROUBLESHOOTING
+----------------------------------------------------------------
+- Build fails with "SDK location not found":
+  The setup-android action handles this automatically. No local.properties needed.
+- "Permission denied" on gradlew:
+  The workflow runs chmod +x gradlew before building.
+- APK not showing in artifacts:
+  Make sure the file path in build.yml matches:
+  app/build/outputs/apk/debug/app-debug.apk
+- Want a release APK instead?
+  Change assembleDebug to assembleRelease in build.yml and add
+  signing config (keystore) as GitHub Secrets if needed.
+
+----------------------------------------------------------------
+FILES IN THIS PROJECT
+----------------------------------------------------------------
+.github/workflows/build.yml      GitHub Actions CI workflow
+GITHUB_BUILD_GUIDE.txt           This file
+app/build.gradle.kts             App build configuration
+build.gradle.kts                 Project build configuration
+settings.gradle.kts              Project settings
+gradle.properties                Gradle settings
+gradlew                          Gradle wrapper (Linux/Mac)
+gradle/wrapper/                  Wrapper properties
+app/src/main/AndroidManifest.xml App manifest (permissions, HOME intent, receiver)
+app/src/main/java/               Kotlin source code
+app/src/main/res/                Resources (drawables, values, themes, xml)
+
+============================================================
+END OF GUIDE
+============================================================
